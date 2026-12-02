@@ -45,6 +45,7 @@
     'home.news.2': { zh: '在芝加哥的 <strong>SwiftX</strong> 开启新篇章，担任自动化物流专员（调度数据分析）。目前我负责协调 12 家配送服务商（DSP）、94 条线路的日常运转，并逐一追查每个包裹的轨迹缺失问题。' },
     'home.news.3': { zh: '论文正式发表了！我关于撤稿论文数据质量的研究已收录于<em>《第 30 届科学技术指标年会（STI-ENID 2026）论文集》</em>，这是一个让我非常自豪的里程碑。<a href="https://zenodo.org/records/22656294" target="_blank" rel="noreferrer">阅读论文 →</a>' },
     'home.news.4': { zh: '加入 <strong>Uniuni</strong> 担任运营分析师。这是我第一次深入接触大规模物流运营，每天约有 18 万单经过分拣环节。' },
+    'home.news.10': { zh: '我的领英专栏 <strong>Industry Signals</strong> 正式上线！信息唾手可得，真正稀缺的是理解与判断信息的能力。在这个专栏里，我持续追踪创始人、投资人和研究者的公开观点，梳理其中的共识、分歧及其可能的含义。<a href="https://www.linkedin.com/pulse/article-one-why-column-exists-luyang-si-k04sc/" target="_blank" rel="noreferrer">为什么要写这个专栏 →</a>' },
     'home.news.5': { zh: '新年伊始加入 <strong>Red then Black（RtB）</strong>，担任用户行为研究分析师，探究人们在不确定性下如何真正做出决策。' },
     'home.news.6': { zh: '在 <strong>Narciszmade, LLC</strong> 担任数据分析师，使用 Python、R 与 Azure SQL 搭建销售分析管道。' },
     'home.news.7': { zh: '毕业啦！正式成为<strong>伊利诺伊大学厄巴纳-香槟分校</strong>校友，获信息科学与数据科学双学科理学学士学位。感谢一路上帮助过我的每一个人。' },
